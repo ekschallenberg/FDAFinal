@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Review · Excel / SQL Exam Practice</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">FDA Study</a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" class="active" aria-current="page">Review</a>
+        <a href="quiz.html">Quiz</a>
+      </nav>
+      <span class="spacer"></span>
+      <button class="icon-btn" id="themeBtn" type="button"></button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1 class="page-title">Review</h1>
+    <p class="page-sub">Excel / SQL Exam Practice · flip each card, mark what you know, and star the ones giving you trouble.</p>
+
+    <section class="toolbar" aria-label="Filters">
+      <div class="row"><span class="label">Section</span><div class="pills" id="fSection"></div></div>
+      <div class="row"><span class="label">Show</span><div class="pills" id="fShow"></div></div>
+      <div class="row">
+        <span class="label">Options</span>
+        <button type="button" class="pill toggle-pill" id="shuffleBtn"></button>
+        <button type="button" class="pill toggle-pill" id="resetBtn"></button>
+      </div>
+    </section>
+
+    <div class="progress-wrap" id="progress"></div>
+    <div id="stage"></div>
+    <div id="termsBlock"></div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/grader.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/review.js"></script>
+</body>
+</html>
